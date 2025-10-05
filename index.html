@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payooo Login</title>
+
+    <!-- Tailwind CSS + DaisyUI -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-[#f4f5f7] min-h-screen flex flex-col justify-center items-center">
+
+    <!-- Header / Logo -->
+    <div class="h-[130px] w-[300px] bg-[url(./assets/bg.png)] bg-cover flex justify-center items-center mb-5">
+        <img src="./assets/Group.png" alt="Payooo Logo" class="h-16">
+    </div>
+
+    <!-- Login Form -->
+    <form class="w-[350px] bg-white rounded-2xl p-8 shadow-md" action="">
+        <div>
+            <label class="font-semibold" for="mobile-Number">
+                Mobile Number
+                <br>
+                <input id="mobile-Number" type="text" placeholder="Enter your Number" class="input input-bordered w-full mt-3 rounded-3xl bg-[#f4f5f7]" />
+            </label>
+        </div>
+
+        <div class="mt-5">
+            <label class="font-semibold" for="pin-Number">
+                4-digit Pin
+                <br>
+                <input id="pin-Number" type="password" placeholder="Enter 4 digits Pin" class="input input-bordered w-full mt-3 rounded-3xl bg-[#f4f5f7]" />
+            </label>
+        </div>
+
+        <button id="loginButton" class="btn btn-primary w-full mt-5 rounded-3xl bg-[#0874F2] text-white">Login</button>
+    </form>
+
+    <!-- JS -->
+    <script src="./script.js"></script>
+</body>
+</html>
